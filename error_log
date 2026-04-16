@@ -1,0 +1,28 @@
+[09-Feb-2025 02:33:09 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[17-Feb-2025 10:52:33 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[16-Apr-2025 16:14:50 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[22-Apr-2025 20:37:44 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[13-Jun-2025 09:28:20 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[16-Jun-2025 01:56:26 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[24-Jun-2025 08:40:51 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[06-Oct-2025 14:30:19 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[06-Oct-2025 14:30:29 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[09-Oct-2025 10:46:24 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home1/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[15-Apr-2026 14:44:59 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[15-Apr-2026 14:44:59 America/Sao_Paulo] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /home2/abinsa49/avaliacao.abinsaut.com.br/store.php:32) in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 41
+[15-Apr-2026 16:46:36 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[15-Apr-2026 16:46:36 America/Sao_Paulo] PHP Warning:  Undefined array key "form09" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 26
+[15-Apr-2026 16:46:36 America/Sao_Paulo] PHP Warning:  Trying to access array offset on null in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 26
+[15-Apr-2026 16:46:36 America/Sao_Paulo] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /home2/abinsa49/avaliacao.abinsaut.com.br/store.php:32) in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 41
+[16-Apr-2026 09:50:08 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[16-Apr-2026 09:50:08 America/Sao_Paulo] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /home2/abinsa49/avaliacao.abinsaut.com.br/store.php:32) in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 41
+[16-Apr-2026 09:59:37 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[16-Apr-2026 09:59:37 America/Sao_Paulo] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /home2/abinsa49/avaliacao.abinsaut.com.br/store.php:32) in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 41
+[16-Apr-2026 11:40:23 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[16-Apr-2026 11:40:23 America/Sao_Paulo] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /home2/abinsa49/avaliacao.abinsaut.com.br/store.php:32) in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 41
+[16-Apr-2026 11:41:21 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[16-Apr-2026 11:41:21 America/Sao_Paulo] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /home2/abinsa49/avaliacao.abinsaut.com.br/store.php:32) in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 41
+[16-Apr-2026 11:59:09 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[16-Apr-2026 11:59:09 America/Sao_Paulo] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /home2/abinsa49/avaliacao.abinsaut.com.br/store.php:32) in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 41
+[16-Apr-2026 16:03:55 America/Sao_Paulo] PHP Warning:  Undefined array key "sugestao" in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 21
+[16-Apr-2026 16:03:55 America/Sao_Paulo] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /home2/abinsa49/avaliacao.abinsaut.com.br/store.php:32) in /home2/abinsa49/avaliacao.abinsaut.com.br/store.php on line 41
