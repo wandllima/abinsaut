@@ -1,6 +1,6 @@
 <div data-form="form02">
     <h1><span>2 <i class="fa fa-arrow-right" aria-hidden="true"></i></span> Classifique sua experiência Pré-venda</h1>
-    <p class="form02_space">Avalie em uma escala de 1 a 5 sua experiência antes da Imersão e o time que atendeu você</p>
+    <p class="form02_space">Avalie em uma escala de 1 a 10 sua experiência antes da Imersão e o time que atendeu você</p>
     <form class="form-one">
         <table color="#FFFEFF">
             <thead>
@@ -31,6 +31,31 @@
                         <div><p>5</p></div>
                     </div>
                 </th>
+                <th id="" aria-label="6" scope="col">
+                    <div title="6">
+                        <div><p>6</p></div>
+                    </div>
+                </th>
+                <th id="" aria-label="7" scope="col">
+                    <div title="7">
+                        <div><p>7</p></div>
+                    </div>
+                </th>
+                <th id="" aria-label="8" scope="col">
+                    <div title="8">
+                        <div><p>8</p></div>
+                    </div>
+                </th>
+                <th id="" aria-label="9" scope="col">
+                    <div title="9">
+                        <div><p>9</p></div>
+                    </div>
+                </th>
+                <th id="" aria-label="10" scope="col">
+                    <div title="10">
+                        <div><p>10</p></div>
+                    </div>
+                </th>
             </tr>
             </thead>
             <tbody>
@@ -53,6 +78,21 @@
                 <td color="#FFFEFF">
                     <input type="radio" name="vendendor" value="5" aria-checked="false">
                 </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="vendendor" value="6" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="vendendor" value="7" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="vendendor" value="8" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="vendendor" value="9" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="vendendor" value="10" aria-checked="false">
+                </td>
             </tr>
             <tr color="#FFFEFF" id="tex">
                 <td color="#FFFEFF" id="tex-dentro">
@@ -72,6 +112,21 @@
                 </td>
                 <td color="#FFFEFF">
                     <input type="radio" name="escritorio" value="5" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="escritorio" value="6" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="escritorio" value="7" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="escritorio" value="8" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="escritorio" value="9" aria-checked="false">
+                </td>
+                <td color="#FFFEFF">
+                    <input type="radio" name="escritorio" value="10" aria-checked="false">
                 </td>
             </tr>
             </tbody>
